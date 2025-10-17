@@ -1,0 +1,35 @@
+{
+  "task": [],
+  "theme": [
+    {
+      "id": "1",
+      "red": "outerred"
+    },
+    {
+      "id": "2",
+      "blue": "outerblue"
+    },
+    {
+      "id": "3",
+      "green": "outergreen"
+    },
+    {
+      "id": "4",
+      "yellow": "outeryellow"
+    },
+    {
+      "id": "5",
+      "white": "outerwhite"
+    },
+    {
+      "id": "6",
+      "black": "outerblack"
+    }
+  ],
+  "currentTheme": [
+    {
+      "id": "1",
+      "red": "outerred"
+    }
+  ]
+}

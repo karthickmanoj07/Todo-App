@@ -1,0 +1,553 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+.outer {
+  height: 100vh;
+  width: 100vw;
+  display: grid;
+  grid-template-columns: 1fr 4fr;
+  background: linear-gradient(280deg, blue, rgb(0, 0, 107));
+  padding: 10px;
+  gap: 5px;
+  overflow: auto;
+}
+
+.outerblue {
+  background: linear-gradient(-280deg, blue, rgb(0, 0, 107));
+}
+
+.outerred {
+  background: linear-gradient(-280deg, rgb(255, 91, 91), rgb(87, 0, 0));
+}
+
+.outergreen {
+  background: linear-gradient(-280deg, rgb(56, 128, 56), rgb(0, 58, 0));
+}
+
+.outeryellow {
+  background: linear-gradient(-280deg, rgb(255, 255, 115), rgb(75, 75, 0));
+}
+
+.outerwhite {
+  background: linear-gradient(-280deg, rgb(255, 255, 255), rgb(178, 178, 178));
+}
+
+.outerblack {
+  background: linear-gradient(-280deg, rgb(52, 52, 52), black);
+}
+
+
+
+
+nav {
+  height: 95vh;
+  padding: 0px 10px 10px 10px;
+  border-radius: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  background-color: rgba(114, 114, 114, 0.7);
+  width: 280px;
+  position: fixed;
+  top: 20px;
+  left: 15px;
+}
+
+nav>.div {
+  margin-top: 60px;
+  height: 50%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  align-items: center;
+}
+
+nav>.div>h1 {
+  font-family: cursive;
+  font-size: 35px;
+  text-transform: capitalize;
+  font-weight: bolder;
+  color: white;
+  margin-bottom: 20px;
+}
+
+.logo {
+  padding-bottom: 10px;
+  border-bottom: 1.6px solid;
+}
+
+.logo>h3 {
+  font-family: cursive;
+  font-size: 20px;
+  text-transform: capitalize;
+  font-weight: bolder;
+  color: rgb(255, 255, 255);
+}
+
+.navigations {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.navigations>div>p {
+  text-decoration: none;
+  font-family: cursive;
+  font-size: 18px;
+  font-weight: 550;
+  color: rgb(255, 255, 255);
+}
+
+.navigations>div {
+  padding: 10px;
+  width: 160px;
+  text-align: justify;
+  border-radius: 10px;
+  cursor: pointer;
+
+  &:hover {
+    background-color: rgba(0, 0, 0, 0.1);
+  }
+
+  &:active {
+    background-color: rgba(0, 0, 0, 0.3);
+  }
+}
+
+main>.content {
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: 50px;
+}
+
+.content>h1 {
+  font-family: cursive;
+  font-size: 35px;
+  text-transform: capitalize;
+  font-weight: bolder;
+  color: white;
+}
+
+.content>p {
+  font-family: cursive;
+  font-size: 15px;
+  text-transform: capitalize;
+  font-weight: 200;
+  color: white;
+  text-shadow: 0px 1px 10px rgba(50, 50, 50, 0.848);
+}
+
+.content>button {
+  padding: 10px;
+  border-radius: 8px;
+  font-family: cursive;
+  font-size: 18px;
+  font-weight: 500;
+  letter-spacing: 1px;
+  text-transform: capitalize;
+  border: none;
+  background-color: white;
+  color: darkblue;
+  cursor: pointer;
+
+  &:hover {
+    background-color: beige;
+  }
+
+  &:active {
+    background-color: rgb(33, 83, 191);
+    color: white;
+  }
+}
+
+.popup {
+  height: 100vh;
+  width: 100vw;
+  position: fixed;
+  top: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: rgba(0, 0, 0, 0.714);
+}
+
+.taskmanager {
+  height: 57%;
+  width: 30%;
+  background-color: rgb(255, 255, 255);
+  border-radius: 10px;
+  box-shadow: 0px 2px 15px rgb(0, 4, 67);
+  padding: 10px;
+}
+
+.taskmanager>form {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.taskmanager>form>input {
+  padding: 6px 0px 6px 0px;
+  margin-top: 3px;
+  padding: 3px;
+  outline: 0;
+  border: none;
+
+  &::placeholder {
+    text-transform: capitalize;
+  }
+}
+
+.btn {
+  border-radius: 5px;
+  outline: 0;
+  border: none;
+  font-size: 15px;
+  text-transform: capitalize;
+  font-family: cursive;
+  cursor: pointer;
+}
+
+input[type="submit"] {
+  background-color: rgb(86, 167, 217);
+}
+
+input[value="cancel"] {
+  background-color: rgb(217, 79, 79);
+}
+
+#priority {
+  outline: none;
+  padding: 6px 6px 6px 6px;
+  margin-top: 3px;
+  border: 1px solid;
+}
+
+.taskmanager>form>label {
+  font-size: 15px;
+  font-weight: bold;
+  color: darkblue;
+  font-family: cursive;
+}
+
+
+.documentManager {
+  height: 100%;
+}
+
+.documentManager>.header {
+  height: 80px;
+  width: 78vw;
+  padding: 10px;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  border-radius: 20px;
+  background-color: rgba(114, 114, 114, 0.7);
+  position: fixed;
+  top: 20px;
+}
+
+.documentManager>.header>h1 {
+  font-family: cursive;
+  font-size: 25px;
+  text-transform: capitalize;
+  font-weight: bolder;
+  color: white;
+}
+
+.documentManager h4 {
+  font-family: cursive;
+  text-transform: capitalize;
+  font-weight: bolder;
+  color: rgb(54, 215, 239);
+}
+
+.documentManager>.header>.navbar {
+  display: flex;
+  gap: 30px;
+}
+
+.navbar>a {
+  color: white;
+  text-decoration: none;
+  text-transform: capitalize;
+  font-size: 18px;
+  font-family: cursive;
+
+  &:hover {
+    color: rgb(129, 181, 241);
+  }
+
+  &:active {
+    color: white;
+  }
+}
+
+.con {
+  height: calc(100vh - 130px);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 78vw;
+  padding: 20px;
+  overflow: auto;
+  position: fixed;
+  bottom: 15px;
+}
+
+::-webkit-scrollbar {
+  display: none;
+}
+
+.con>div {
+  margin-top: 10px;
+  width: 65%;
+}
+
+.high{
+  border-left: 10px solid red;
+  border-right: 10px solid red;
+}
+
+.medium{
+  border-left: 10px solid yellow;
+  border-right: 10px solid yellow;
+}
+
+.low{
+  border-left: 10px solid green;
+  border-right: 10px solid green;
+}
+
+.taskList {
+  margin-top: 8px;
+  padding: 15px;
+  border-radius: 40px;
+  background-color: rgb(255, 255, 255);
+  padding: 20px;
+  box-shadow: 2px 2px 10px rgba(49, 49, 49, 0.8);
+}
+
+.taskCont {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  justify-content: center;
+  margin-left: 25px;
+}
+
+.taskList>.taskCont>h2 {
+  font-family: cursive;
+  text-transform: capitalize;
+  font-weight: bolder;
+  color: rgb(0, 42, 255);
+}
+
+.taskList>.taskCont>h2>span {
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  text-transform: capitalize;
+  font-weight: lighter;
+  font-size: smaller;
+  color: rgb(0, 0, 0);
+}
+
+.taskList>.taskCont>dl>dt>h2 {
+  font-family: cursive;
+  text-transform: capitalize;
+  font-weight: bolder;
+  color: rgb(0, 42, 255);
+}
+
+.taskList>.taskCont>dl>dd {
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  text-transform: capitalize;
+  font-weight: lighter;
+  font-size: smaller;
+  color: rgb(0, 0, 0);
+}
+
+.taskList>.taskCont>.checkBox {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  padding: 3px;
+}
+
+.unTickBox {
+  appearance: none;
+  width: 20px;
+  height: 20px;
+  border: 2px solid rgb(0, 21, 103);
+  border-radius: 5px;
+  transition: all 80ms ease;
+  cursor: pointer;
+  outline: 0;
+
+  &:hover {
+    border-color: rgb(90, 117, 247);
+  }
+
+  &:checked {
+    background-color: rgb(255, 255, 255);
+    border-color: rgb(0, 42, 255);
+  }
+}
+
+.tickBox {
+  appearance: none;
+  width: 20px;
+  height: 20px;
+  border: 2px solid white;
+  border-radius: 5px;
+  cursor: pointer;
+  outline: 0;
+  background-color: rgb(0, 42, 255);
+}
+
+
+input[type="checkbox"]+label {
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  text-transform: capitalize;
+  font-weight: lighter;
+  font-size: smaller;
+  color: rgb(0, 0, 0);
+}
+
+.colorbox {
+  display: flex;
+  gap: 20px;
+  padding: 30px;
+  border-radius: 20px;
+  background-color: rgba(255, 255, 255, 0.2);
+}
+
+.colorbox>button {
+  padding: 10px;
+  width: 100px;
+  border-radius: 8px;
+  font-family: cursive;
+  font-size: 18px;
+  font-weight: 500;
+  letter-spacing: 1px;
+  text-transform: capitalize;
+  border: none;
+  cursor: pointer;
+}
+
+.btn-red {
+  background-color: red;
+  color: white;
+
+  &:hover {
+    background-color: rgb(252, 63, 63);
+  }
+
+  &:active {
+    background-color: red;
+  }
+}
+
+.btn-blue {
+  background-color: blue;
+  color: white;
+
+  &:hover {
+    background-color: rgb(63, 63, 252);
+  }
+
+  &:active {
+    background-color: blue;
+  }
+}
+
+.btn-green {
+  background-color: green;
+  color: white;
+
+  &:hover {
+    background-color: rgb(54, 136, 54);
+  }
+
+  &:active {
+    background-color: green;
+  }
+}
+
+.btn-yellow {
+  background-color: rgb(161, 161, 0);
+  color: white;
+
+  &:hover {
+    background-color: rgb(150, 150, 63);
+  }
+
+  &:active {
+    background-color: rgb(161, 161, 0);
+  }
+}
+
+.btn-white {
+  background-color: white;
+  color: black;
+
+  &:hover {
+    background-color: rgb(210, 210, 210);
+  }
+
+  &:active {
+    background-color: white;
+  }
+}
+
+.btn-black {
+  background-color: black;
+  color: white;
+
+  &:hover {
+    background-color: rgb(63, 63, 63);
+  }
+
+  &:active {
+    background-color: black;
+  }
+}
+
+.del {
+  padding: 10px;
+  border-radius: 8px;
+  font-family: cursive;
+  font-size: 15px;
+  font-weight: 500;
+  letter-spacing: 1px;
+  text-transform: capitalize;
+  border: none;
+  cursor: pointer;
+}
+
+.content>h1{
+  text-shadow: 0px 1px 10px rgba(53, 53, 53, 0.795);
+}
+
+.priority-box{
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 35px;
+}
+
+.priority-box>li{
+  list-style: none;
+  text-transform: capitalize;
+  color: white;
+  font-size: 15px;
+  font-family: cursive;
+  font-weight: 500;
+}
